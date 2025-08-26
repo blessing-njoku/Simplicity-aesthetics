@@ -1,0 +1,23 @@
+.wrapper{
+  border: 2px solid red;
+  display: flex;
+  height: 70vh;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+}
+#wrap{
+  background: blue;
+  padding: 10px 20px;
+  width: 100px;
+  box-shadow: 2px 4px 4px;
+  border-radius: 100%;
+  width: 100px;
+  height: 100px;
+  animation: bounce 2s ease-in-out infinite alternate;
+
+}
+#wrap{
+  
+}

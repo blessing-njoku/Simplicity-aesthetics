@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    background: #f2f4f7;
+}
+.container{
+    border: solid;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.leftside{
+    border: solid;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.leftside img{
+    width: 300px;
+    border: solid;
+    margin-left: -28px;
+}
+.leftside span{
+    font-size: 28px;
+    width: 500px;
+}
+.rightside{
+    border: solid;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.rightside #leftContent{
+    background: #ffffff;
+    text-align: center;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 4px;
+    border-radius: 10px;
+
+}
+#leftContent form{
+    border: solid;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#leftContent form .fill{
+    padding: 14px 16px;
+    font-size: 17px;
+    border: 1px solid rgb(221, 223, 226);
+    border-radius: 6px;
+    outline:none ;
+}
+#leftContent form input[type=submit]{
+    background: #0866ff;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    padding: 16px;
+}
+.leftContent .link{
+    
+}

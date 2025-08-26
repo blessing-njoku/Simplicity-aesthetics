@@ -1,0 +1,9 @@
+button{
+  border: none;
+  padding: 10px 20px;
+  color: #221a22;
+  background-color: #8d4bad;
+  border-radius: 20px;
+  transition: all, 0.3s ease-in-out;
+  
+}
